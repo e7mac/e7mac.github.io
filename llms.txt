@@ -25,6 +25,7 @@ Music apps and tools he builds:
 - [Music Ed textbook examples](https://textbook.realmusictheory.com/): playable examples from classic public-domain music-theory and orchestration textbooks.
 - [Playable Books](https://playablebook.com/): classic music textbooks (Fux, Rameau, Rimsky-Korsakov, Schoenberg and others) in reading editions whose examples play in the browser, beside the original scans where available.
 - [Jazz Changes](https://jazzchanges.app/): learn jazz standards by ear — essential recordings in listening order, what to listen for, and the chord changes.
+- [Counterpoint Checker](https://playablebook.com/counterpoint/): write species counterpoint against Fux's cantus firmi, or add a part to Goetschius's melodies, and get each master's corrections in his own words.
 - [Music Tutor](https://musictutor.app/): MCP connector that gives Claude and ChatGPT playable notation, chords, harmony examples, sight-reading and ear-training tools.
 - [Whozart](https://whozart.com/): a classical-music listening quiz — hear a piece, name it, share the score.
 - [MIDI Memos](https://midimemos.com/): one-tap MIDI recorder for iPhone and iPad that exports .mid files to any DAW.
